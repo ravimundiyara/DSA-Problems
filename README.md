@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/ravimundiyara/DSA-Problems/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/ravimundiyara/DSA-Problems/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/ravimundiyara/DSA-Problems/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/ravimundiyara/DSA-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/ravimundiyara/DSA-Problems/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/ravimundiyara/DSA-Problems/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/ravimundiyara/DSA-Problems/tree/master/0088-merge-sorted-array) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ravimundiyara/DSA-Problems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/ravimundiyara/DSA-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ravimundiyara/DSA-Problems/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0287-find-the-duplicate-number](https://github.com/ravimundiyara/DSA-Problems/tree/master/0287-find-the-duplicate-number) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ravimundiyara/DSA-Problems/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/ravimundiyara/DSA-Problems/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/ravimundiyara/DSA-Problems/tree/master/0037-sudoku-solver) |
+| [0074-search-a-2d-matrix](https://github.com/ravimundiyara/DSA-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/ravimundiyara/DSA-Problems/tree/master/0079-word-search) |
 ## Depth-First Search
 |  |
