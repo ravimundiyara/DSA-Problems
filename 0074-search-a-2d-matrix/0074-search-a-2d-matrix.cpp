@@ -1,37 +1,22 @@
 class Solution {
 public:
-    bool searchInrow(vector<vector<int>>& matrix, int target,int row) {
-        int n=matrix[0].size();
-        int st=0, end=n-1;
-        while(st<=end){
-            int mid=st+ (end-st)/2;
-            if(target==matrix[row][mid]){
+    bool searchMatrix(vector<vector<int>>& matrix, int target) {
+        int row=matrix.size(), col=matrix[0].size();
+        int low=0, high=row*col-1;
+        while(low<=high){
+            int guess=low+(high-low)/2;
+            int temp_row=guess/col;
+            int temp_col=guess%col;
+            if(matrix[temp_row][temp_col]==target){
                 return true;
             }
-            else if(target>matrix[row][mid]){
-                st=mid+1;
+            else if(matrix[temp_row][temp_col]<target){
+                low=guess+1;
             }
             else{
-                end=mid-1;
+                high=guess-1;
             }
         }
-        return false;
-    }
-
-    bool searchMatrix(vector<vector<int>>& matrix, int target) {
-       int m=matrix.size(), n=matrix[0].size();
-       int strow=0, endrow=m-1;
-       while(strow<=endrow){
-        int midrow=strow+ (endrow-strow)/2;
-        if(target>=matrix[midrow][0] && target<=matrix[midrow][n-1]){
-            return searchInrow(matrix, target, midrow);
-        }else if(target<=matrix[midrow][0]){
-            endrow=midrow-1;
-        }
-        else{
-            strow=midrow+1;
-        }
-       }
         return false;
     }
 };
